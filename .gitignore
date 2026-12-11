@@ -1,0 +1,22 @@
+
+# Maven
+target/
+
+# Local database
+data/
+datas/
+*.mv.db
+*.lock.db
+*.trace.db
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
